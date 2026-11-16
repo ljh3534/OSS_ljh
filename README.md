@@ -18,14 +18,14 @@
 ## DORA 지표 현황
 
 <!-- DORA:START -->
-_2026-11-09 14:10 KST 자동 갱신 · [이번 주 보고서](reports/weekly/2026-W46.md)_
+_2026-11-16 14:23 KST 자동 갱신 · [이번 주 보고서](reports/weekly/2026-W47.md)_
 
 | 지표 | 값 | 성과 수준 |
 |---|---|---|
-| Deployment Frequency | 주 3.0회 (최근 28일 동안 12회) | High |
-| Lead Time for Changes | 25초 (중앙값) | Elite |
+| Deployment Frequency | 주 0.0회 (최근 28일 동안 0회) | — |
+| Lead Time for Changes | — (중앙값) | — |
 | MTTR | — (장애 0건) | — |
-| Change Failure Rate | 0.0% (실패한 배포 0회) | Elite |
+| Change Failure Rate | — (실패한 배포 0회) | — |
 <!-- DORA:END -->
 
 [![DORA 대시보드](docs/assets/dashboard.png)](https://ljh3534.github.io/OSS_ljh/)

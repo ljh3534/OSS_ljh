@@ -1,91 +1,18 @@
 {
   "repository": "ljh3534/OSS_ljh",
-  "generated_at": "2026-11-09T05:10:33+00:00",
+  "generated_at": "2026-11-16T05:23:27+00:00",
   "days": 28,
-  "deployments_per_week": 3.0,
+  "deployments_per_week": 0.0,
   "failed_deployments": 0,
-  "lead_time_hours": 0.007,
+  "lead_time_hours": null,
   "mttr_hours": null,
-  "change_failure_rate": 0.0,
+  "change_failure_rate": null,
   "levels": {
-    "deployment_frequency": "High",
-    "lead_time": "Elite",
+    "deployment_frequency": null,
+    "lead_time": null,
     "mttr": null,
-    "change_failure_rate": "Elite"
+    "change_failure_rate": null
   },
-  "deployments": [
-    {
-      "sha": "113deb2",
-      "time": "2026-10-13T06:16:32+00:00",
-      "commits": 0,
-      "lead_time_hours": null
-    },
-    {
-      "sha": "7fadfa9",
-      "time": "2026-10-13T06:18:06+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.006
-    },
-    {
-      "sha": "61b8461",
-      "time": "2026-10-13T06:19:53+00:00",
-      "commits": 2,
-      "lead_time_hours": 0.009
-    },
-    {
-      "sha": "5a044bc",
-      "time": "2026-10-13T06:21:32+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.011
-    },
-    {
-      "sha": "5a62ea0",
-      "time": "2026-10-15T01:52:44+00:00",
-      "commits": 2,
-      "lead_time_hours": 21.679
-    },
-    {
-      "sha": "a6c963a",
-      "time": "2026-10-15T01:53:50+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.006
-    },
-    {
-      "sha": "4f77efb",
-      "time": "2026-10-15T02:23:55+00:00",
-      "commits": 2,
-      "lead_time_hours": 0.015
-    },
-    {
-      "sha": "9f5f498",
-      "time": "2026-10-15T04:36:42+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.007
-    },
-    {
-      "sha": "53a479d",
-      "time": "2026-10-15T04:39:20+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.006
-    },
-    {
-      "sha": "8c4bc78",
-      "time": "2026-10-15T04:40:21+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.006
-    },
-    {
-      "sha": "49d1037",
-      "time": "2026-10-15T04:49:39+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.006
-    },
-    {
-      "sha": "76b293f",
-      "time": "2026-10-15T04:52:39+00:00",
-      "commits": 1,
-      "lead_time_hours": 0.007
-    }
-  ],
+  "deployments": [],
   "incidents": []
 }
